@@ -1,0 +1,1 @@
+# MVP sin dependencias externas: la imagen semanal se genera como SVG.
