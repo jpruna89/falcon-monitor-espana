@@ -63,7 +63,6 @@ def main() -> None:
     report = build_report(load_flights(args.input))
     args.output.mkdir(parents=True, exist_ok=True)
     (args.output / "report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
-    (args.output / "dry_run_post.txt").write_text("[DRY RUN] Informe generado; no se publica en X.
-", encoding="utf-8")
+    (args.output / "dry_run_post.txt").write_text("[DRY RUN] Informe generado; no se publica en X.\n", encoding="utf-8")
     render_weekly_image(report, args.output / "weekly_summary.png")
     print(json.dumps({"flights": report["flight_count"], "output": str(args.output)}, ensure_ascii=False))
