@@ -1,0 +1,16 @@
+[
+  {
+    "id": "2024-03-27-torrejon-retorno",
+    "completed_at": "2024-03-27T17:30:00+01:00",
+    "aircraft": "Falcon 900",
+    "origin": "Torrejón de Ardoz",
+    "destination": "Torrejón de Ardoz",
+    "duration_minutes": 49,
+    "official_source_url": "https://www.elnacional.cat/es/politica/falcon-sanchez-sufre-incidente-volver-base-torrejon_1186431_102.html",
+    "passenger_attribution": {
+      "status": "press_reported",
+      "explicit_link_to_flight": true,
+      "press_source_url": "https://www.europapress.es/nacional/noticia-falcon-sanchez-obligado-regresar-madrid-problema-tecnico-20240327201821.html"
+    }
+  }
+]
